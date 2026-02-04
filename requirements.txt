@@ -1,0 +1,7 @@
+customtkinter==5.2.2
+spleeter==2.3.0
+basic-pitch==0.2.0
+numpy<2.0.0
+soundfile==0.12.1
+Pillow==10.0.0
+pyinstaller==5.13.0

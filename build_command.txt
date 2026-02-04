@@ -1,0 +1,11 @@
+# PyInstaller Command for Standalone EXE
+# Note: Ensure Python 3.10 is used and all requirements are installed.
+# Hidden imports for TensorFlow and Spleeter are handled via --collect-all.
+
+pyinstaller --onefile --windowed --name "DrumExtract" \
+--collect-all spleeter \
+--collect-all basic_pitch \
+--hidden-import=tensorflow \
+--hidden-import=spleeter.utils \
+--add-data "pretrained_models;pretrained_models" \
+main_app.py
